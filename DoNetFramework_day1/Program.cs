@@ -6,8 +6,10 @@ using System.Data;
 using System.Data.SqlClient;
 
 
-AdoDotNet adoDotNet = new AdoDotNet();
-adoDotNet.delete();
+//AdoDotNet adoDotNet = new AdoDotNet();
+//adoDotNet.delete();
+DapperExample dapperExample = new DapperExample();
+dapperExample.read();
 //Console.WriteLine("Hello, World!");
 //string connectionString = "Data Source=DESKTOP-CE97PRM\\MSSQLSERVER_HMT;Initial Catalog =SQLServer;User Id=sa;Password=p@ssw0rd";
 //SqlConnection connection = new SqlConnection(connectionString);
