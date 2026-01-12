@@ -133,6 +133,7 @@ namespace ADODONET_day1
         {
             Console.WriteLine("DeleteID");
             string id = Console.ReadLine();
+            Console.WriteLine(id);
             SqlConnection connection = new SqlConnection(_connectionString);
             connection.Open();
             string query = @"DELETE FROM [dbo].[Table_Blog]
